@@ -1,0 +1,7 @@
+{
+    "exp_name": "skeleton_integrity_test",
+    "video_list": [
+        "path/to/video1.mp4",
+        "path/to/video2.mp4"
+    ]
+}

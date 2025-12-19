@@ -1,0 +1,275 @@
+{
+    "annotations": [
+        {
+            "area": 0,
+            "bbox": [
+                0,
+                0,
+                0,
+                0
+            ],
+            "category_id": 1,
+            "color": "",
+            "id": 1,
+            "image_id": 1,
+            "isbbox": false,
+            "iscrowd": false,
+            "keypoints": [
+                0,
+                0,
+                2
+            ],
+            "metadata": {
+            },
+            "num_keypoints": 1,
+            "segmentation": [
+            ]
+        }
+    ],
+    "categories": [
+        {
+            "color": "",
+            "id": 1,
+            "keypoint_colors": [
+                [
+                    191,
+                    92,
+                    77
+                ],
+                [
+                    217,
+                    145,
+                    0
+                ],
+                [
+                    157,
+                    19,
+                    191
+                ],
+                [
+                    115,
+                    57,
+                    65
+                ],
+                [
+                    255,
+                    180,
+                    153
+                ],
+                [
+                    208,
+                    217,
+                    87
+                ],
+                [
+                    11,
+                    94,
+                    115
+                ],
+                [
+                    0,
+                    0,
+                    255
+                ],
+                [
+                    115,
+                    11,
+                    94
+                ],
+                [
+                    255,
+                    133,
+                    51
+                ],
+                [
+                    81,
+                    140,
+                    14
+                ],
+                [
+                    130,
+                    199,
+                    217
+                ],
+                [
+                    77,
+                    128,
+                    104
+                ],
+                [
+                    0,
+                    0,
+                    217
+                ],
+                [
+                    255,
+                    26,
+                    179
+                ],
+                [
+                    13,
+                    43,
+                    128
+                ],
+                [
+                    156,
+                    115,
+                    191
+                ],
+                [
+                    255,
+                    26,
+                    56
+                ],
+                [
+                    191,
+                    51,
+                    0
+                ],
+                [
+                    115,
+                    99,
+                    34
+                ],
+                [
+                    51,
+                    255,
+                    241
+                ],
+                [
+                    51,
+                    105,
+                    255
+                ]
+            ],
+            "keypoints": [
+                "Snout",
+                "Neck",
+                "Base left ear",
+                "Base right ear",
+                "Tip left ear",
+                "Tip right ear",
+                "Left shoulder",
+                "Right shoulder",
+                "Left elbow",
+                "Right elbow",
+                "Left hand",
+                "Right hand",
+                "Left flank",
+                "Right flank",
+                "Left hip",
+                "Right hip",
+                "Left knee",
+                "Right knee",
+                "Left foot",
+                "Right foot",
+                "Base tail",
+                "Tip tail"
+            ],
+            "metadata": {
+            },
+            "name": "pig",
+            "skeleton": [
+                [
+                    0,
+                    1
+                ],
+                [
+                    1,
+                    2
+                ],
+                [
+                    7,
+                    9
+                ],
+                [
+                    8,
+                    10
+                ],
+                [
+                    9,
+                    11
+                ],
+                [
+                    12,
+                    14
+                ],
+                [
+                    13,
+                    15
+                ],
+                [
+                    14,
+                    16
+                ],
+                [
+                    14,
+                    20
+                ],
+                [
+                    15,
+                    17
+                ],
+                [
+                    15,
+                    20
+                ],
+                [
+                    16,
+                    18
+                ],
+                [
+                    1,
+                    3
+                ],
+                [
+                    17,
+                    19
+                ],
+                [
+                    20,
+                    21
+                ],
+                [
+                    1,
+                    7
+                ],
+                [
+                    1,
+                    6
+                ],
+                [
+                    2,
+                    4
+                ],
+                [
+                    3,
+                    5
+                ],
+                [
+                    6,
+                    12
+                ],
+                [
+                    6,
+                    8
+                ],
+                [
+                    7,
+                    13
+                ]
+            ],
+            "supercategory": "pig"
+        }
+    ],
+    "images": [
+        {
+            "dataset_id": 1,
+            "file_name": "filename.png",
+            "height": 0,
+            "id": 1,
+            "path": "/path/to/file/filename.png",
+            "width": 0
+        }
+    ]
+}

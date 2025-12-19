@@ -1,0 +1,13 @@
+{
+    "path_to_dirs": "outputs/",
+    "train": {
+            "easy": 34,
+            "medium": 33,
+            "hard": 33
+    },
+    "val": {
+        "easy": 7,
+        "medium": 7,
+        "hard": 6
+    }
+}
